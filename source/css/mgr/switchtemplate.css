@@ -111,3 +111,13 @@
     margin: 0 15px;
   }
 }
+.modx3.switchtemplate-window .x-form-field-wrap > .x-superboxselect {
+  box-sizing: border-box;
+  width: 100% !important;
+  min-height: 30px;
+  padding-bottom: 0;
+}
+
+.modx3.switchtemplate-window .x-form-field-wrap > .x-superboxselect ul {
+  padding-top: 1px;
+}

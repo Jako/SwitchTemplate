@@ -18,3 +18,15 @@ $modx3-blue: #234368;
     }
   }
 }
+
+// The superboxselect has an inline width plus padding, so it is wider and higher than the other fields
+.modx3.switchtemplate-window .x-form-field-wrap > .x-superboxselect {
+  box-sizing: border-box;
+  width: 100% !important;
+  min-height: 30px;
+  padding-bottom: 0;
+
+  ul {
+    padding-top: 1px;
+  }
+}
